@@ -1,9 +1,9 @@
 // Micro Hub offline support: the app and every lecture file keep working without a connection.
 // Bump V when you change this file. Content files (json, md, js, html) are fetched fresh when online,
 // so new lectures show up without touching the service worker; the saved copy is used offline.
-const V = "micro-hub-v1";
+const V = "micro-hub-v2";
 const SHELL = [
-  "./", "./index.html", "./app.js", "./lib/lecture-lib.js", "./lib/formulas.js", "./lib/apply.js", "./lib/path.js", "./lib/cat.js", "./lib/graphs.js",
+  "./", "./index.html", "./app.js", "./lib/lecture-lib.js", "./lib/formulas.js", "./lib/apply.js", "./lib/path.js", "./lib/cat.js", "./lib/focus.js", "./lib/graphs.js",
   "./lib/firebase-config.js", "./lib/firebase-sync.js",
   "./courses/micro/course.json", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"
 ];
